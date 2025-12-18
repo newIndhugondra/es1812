@@ -1,6 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { FormbuilderComponent } from './FormBuilder.component';
 
-import { FormbuilderComponent } from './formbuilder.component';
+// import { FormbuilderComponent } from './formbuilder.component';
 
 describe('FormbuilderComponent', () => {
   let component: FormbuilderComponent;

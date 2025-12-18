@@ -1,7 +1,16 @@
-<app-formbuilder></app-formbuilder>
-<app-form></app-form>
-<app-apiclient></app-apiclient>
-<app-async></app-async>
+<!-- <app-boot></app-boot> -->
+
+<h3><a [routerLink]="['/home']">Home</a></h3>
+<h3><a [routerLink]="['/aboutus']">Aboutus</a></h3>
+<h3><a [routerLink]="['/register]">Register</a></h3>
+<h3><button (click)="renderHome('/home')">Home</button></h3>
+<h3><button (click)="renderAboutus('/aboutus')">Aboutus</button></h3>
+<h3><button (click)="renderRegister('/register')">Register</button></h3>
+<router-outlet></router-outlet>
+<!-- <app-formbuilder></app-formbuilder>
+<app-form></app-form> -->
+<!-- <app-apiclient></app-apiclient>
+<app-async></app-async> -->
 <!-- <app-data2></app-data2>
 <app-data></app-data>
 <app-product-card></app-product-card> -->

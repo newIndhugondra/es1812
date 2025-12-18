@@ -13,7 +13,9 @@ import { ApiclientComponent } from './apiclient/apiclient.component';
 import { provideHttpClient } from '@angular/common/http';
 import { FormComponent } from './form/form.component';
 import { ReactiveFormsModule } from '@angular/forms';
-import { FormbuilderComponent } from './formbuilder/formbuilder.component';
+import { FormbuilderComponent } from './formbuilder/FormBuilder.component';
+import { BootComponent } from './boot/boot.component';
+//import { FormbuilderComponent } from './formbuilder/formbuilder.component';
 
 @NgModule({
   declarations: [
@@ -25,6 +27,7 @@ import { FormbuilderComponent } from './formbuilder/formbuilder.component';
     ApiclientComponent,
     FormComponent,
     FormbuilderComponent,
+    BootComponent,
     
   ],
   imports: [
